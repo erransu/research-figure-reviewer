@@ -1,5 +1,11 @@
 # Release notes
 
+
+## v1.0.0
+
+- First public release under CC BY 4.0.
+- The Gemini ZIP is byte-identical to the candidate that passed the tagged Gemini Apps test.
+
 ## v1.0.0-rc.2
 
 - Labelled confirmed problems and optional choices in the specimen review and made their trade-offs explicit.

@@ -8,7 +8,7 @@ Use public, simulated or appropriately authorised material. Keep unpublished, id
 
 | If you want to… | Start here |
 | --- | --- |
-| Use the reviewer in Gemini Apps | Choose the dedicated Gemini ZIP from GitHub Releases when published, then follow the [Quick Start](skills/research-figure-reviewer/references/quick-start.md) to upload it in Skills. |
+| Use the reviewer in Gemini Apps | Choose the dedicated Gemini ZIP from [GitHub Releases](https://github.com/erransu/research-figure-reviewer/releases), then follow the [Quick Start](skills/research-figure-reviewer/references/quick-start.md) to upload it in Skills. |
 | Use an Agent Skills host such as Claude Code, Antigravity, Codex or Cursor | Install the complete [`research-figure-reviewer` skill folder](skills/research-figure-reviewer/) using your host's setup instructions. |
 | Use an ordinary chat | Paste the [standalone prompt](skills/research-figure-reviewer/references/figure-reviewer-prompt.txt) and supply an authorised example. |
 | Review a figure offline | [Printable CLEAR card](skills/research-figure-reviewer/assets/CLEAR-card.pdf) or [text version](skills/research-figure-reviewer/assets/CLEAR-card.md) |
@@ -21,4 +21,4 @@ The response gives a first reading, the evidence and its limits, up to three pri
 
 Erran Su developed CLEAR for *From Data to Understanding: Clearer Visual Communication for Researchers*. CLEAR is a teaching rubric. ChatGPT assisted with drafting and packaging the reviewer. Gemini reviewed a blind example during workshop development. The sample figures and fixture data are simulated.
 
-This is the `v1.0.0-rc.2` review candidate. Reuse terms will be added once the licence is approved. See the [release notes](CHANGELOG.md).
+Version 1.0.0 is licensed under [CC BY 4.0](LICENSE). Credit Erran Su and indicate any changes. See the [release notes](CHANGELOG.md).
