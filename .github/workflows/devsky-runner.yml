@@ -10,7 +10,7 @@ permissions:
 jobs:
   runner:
     name: Devsky runner
-    runs-on: [self-hosted, linux, devsky-small]
+    runs-on: [self-hosted, linux, devsky-medium]
     steps:
       - name: Checkout
         uses: actions/checkout@v7
